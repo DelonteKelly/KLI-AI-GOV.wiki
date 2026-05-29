@@ -1,4 +1,4 @@
-OFFICE OF THE FIDUARY
+OFFICE OF THE FIDUCIARY 
 
 Kelly Legacy Estates
 
